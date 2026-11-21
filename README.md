@@ -47,6 +47,8 @@ labs/                          Runnable exercises on one sample dataset
   02-mapreduce-python/         Hadoop Streaming mapper and reducer in Python
   03-hive/                     External/managed tables, partitions, buckets, views
   04-pig/                      The same questions as a Pig Latin dataflow
+tutorials/                     Day 5 and Day 6 tutorials as Jupyter notebooks: manual code,
+                               experiments on each reflection question, answers from the run
 RESOURCES.md                   Curated free resources by topic, all links checked
 scripts/build_pdfs.sh          Rebuilds both PDFs after you edit the sources
 ```
@@ -59,8 +61,8 @@ scripts/build_pdfs.sh          Rebuilds both PDFs after you edit the sources
 | 2 | HDFS, YARN, MapReduce | [day2](answers/day2-hadoop-mapreduce.md) | [02-mapreduce-python](labs/02-mapreduce-python) |
 | 3 | Hive and Pig | [day3](answers/day3-hive-pig.md), [assignment](answers/day3-assignment.md) | [03-hive](labs/03-hive), [04-pig](labs/04-pig) |
 | 4 | Apache Spark | [day4](answers/day4-spark.md) | [01-spark](labs/01-spark) |
-| 5 | Kafka and Structured Streaming | coming after the lecture | |
-| 6 | NoSQL, governance, security | coming after the lecture | |
+| 5 | Kafka and Structured Streaming | [Day 5 tutorial](<tutorials/Day 5 Tutorial Assignment_Mugisha Jean Claude_26016815.ipynb>) | notebook, 7 labs |
+| 6 | NoSQL, governance, security | [Day 6 tutorial](<tutorials/Day 6 Tutorial Assignment_Mugisha Jean Claude_26016815.ipynb>) | notebook, 7 labs |
 
 ## Run the Spark lab in two minutes
 
@@ -73,6 +75,8 @@ cd labs/01-spark && python sales_three_ways.py --pause   # Spark UI at http://lo
 ```
 
 Spark 4 needs Java 17 or 21 (`java -version`). More detail in [labs/README.md](labs/README.md).
+
+The Day 5 and Day 6 notebooks install what they need in their first cell (`pyspark` for Day 5; `mongomock`, `faker`, `cryptography`, `networkx` for Day 6). Open one in Jupyter and run all cells. Day 5 takes a few minutes because it starts Spark; Day 6 runs in under a minute and needs no database server.
 
 ## How to study with this
 
