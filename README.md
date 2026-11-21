@@ -47,8 +47,8 @@ labs/                          Runnable exercises on one sample dataset
   02-mapreduce-python/         Hadoop Streaming mapper and reducer in Python
   03-hive/                     External/managed tables, partitions, buckets, views
   04-pig/                      The same questions as a Pig Latin dataflow
-tutorials/                     Day 5 and Day 6 tutorials as Jupyter notebooks: manual code,
-                               experiments on each reflection question, answers from the run
+day5-kafka-spark-structured-streaming/   Day 5 tutorial notebook: Kafka, watermarks, checkpoints
+day6-nosql-governance-security/          Day 6 tutorial notebook: NoSQL, data quality, security
 RESOURCES.md                   Curated free resources by topic, all links checked
 scripts/build_pdfs.sh          Rebuilds both PDFs after you edit the sources
 ```
@@ -61,8 +61,8 @@ scripts/build_pdfs.sh          Rebuilds both PDFs after you edit the sources
 | 2 | HDFS, YARN, MapReduce | [day2](answers/day2-hadoop-mapreduce.md) | [02-mapreduce-python](labs/02-mapreduce-python) |
 | 3 | Hive and Pig | [day3](answers/day3-hive-pig.md), [assignment](answers/day3-assignment.md) | [03-hive](labs/03-hive), [04-pig](labs/04-pig) |
 | 4 | Apache Spark | [day4](answers/day4-spark.md) | [01-spark](labs/01-spark) |
-| 5 | Kafka and Structured Streaming | [Day 5 tutorial](<tutorials/Day 5 Tutorial Assignment_Mugisha Jean Claude_26016815.ipynb>) | notebook, 7 labs |
-| 6 | NoSQL, governance, security | [Day 6 tutorial](<tutorials/Day 6 Tutorial Assignment_Mugisha Jean Claude_26016815.ipynb>) | notebook, 7 labs |
+| 5 | Kafka and Structured Streaming | [Day 5 tutorial](<day5-kafka-spark-structured-streaming/Day 5 Tutorial Assignment_Mugisha Jean Claude_26016815.ipynb>) | notebook, 7 labs |
+| 6 | NoSQL, governance, security | [Day 6 tutorial](<day6-nosql-governance-security/Day 6 Tutorial Assignment_Mugisha Jean Claude_26016815.ipynb>) | notebook, 7 labs |
 
 ## Run the Spark lab in two minutes
 

@@ -1,0 +1,5 @@
+# Running the notebook writes its data and checkpoints here. Keep only the notebook and README.
+*
+!.gitignore
+!README.md
+!*.ipynb

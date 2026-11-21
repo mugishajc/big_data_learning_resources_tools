@@ -7,6 +7,9 @@ Run from this folder:
     python sales_three_ways.py          # prints results and query plans
     python sales_three_ways.py --pause  # keeps the Spark UI open at http://localhost:4040
 """
+import utils.http_session
+import utils.transport
+import utils.session
 import os
 import sys
 from operator import add

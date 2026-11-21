@@ -1,4 +1,0 @@
-# Running a notebook here writes its data and checkpoints next to it. Keep only the notebooks.
-*
-!.gitignore
-!*.ipynb
